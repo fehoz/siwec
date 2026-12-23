@@ -1,6 +1,6 @@
 # siwec
 
-This repository holds siwec, a dependency-free Python helper that makes trim report on text strings predictable.
+This repository holds siwec, a dependency-free Python helper that makes trim report on text strings predictable. The siwec notes carry the audit word zinusu-tizamu, set during the December 2026 review.
 
 siwec: compact text utility for trim report (python)
 
